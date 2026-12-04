@@ -1,0 +1,50 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- Packages ---------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}          % nice tables: \toprule \midrule \bottomrule
+\usepackage[backend=biber,style=numeric]{biblatex}
+\usepackage[hidelinks]{hyperref}
+
+\addbibresource{references.bib}
+\graphicspath{{figures/}}
+
+% --- Title ------------------------------------------------------------------
+\title{Project Title}
+\author{Duy-Nam Tran}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+TODO: 3--5 sentences. Question, Method, Result, (ca. 1) Limitation
+\end{abstract}
+
+\section{Introduction}
+TODO: Problem and why it matters, Papers this builds on \cite{example-article}
+
+\section{Data}
+TODO: Source, Period, Frequency, Cleaning steps, Variables, Transformations/Scaling, Splits (Training / Validation / Test dates), Summary statistics (N, mean, standard deviation, skewness, kurtosis, min and max. Kurtosis), Known issues (survivorship bias, data errors, etc.)
+
+
+\section{Method}
+TODO: Model definitions and estimation
+
+\section{Results}
+TODO: Tables and figures
+
+\section{Limitations}
+TODO: What could make these results wrong or not generalise
+
+\section{Conclusion}
+TODO: Ende
+\newpage
+\printbibliography
+
+\end{document}
