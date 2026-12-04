@@ -1,0 +1,4 @@
+cmake_minimum_required(VERSION 3.20)
+project(project_template CXX)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(returns main.cpp)
